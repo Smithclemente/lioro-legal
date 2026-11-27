@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Términos de Servicio — Lioro</title>
+  
+  <style>
+    :root { --bg: #0b0e16; --card: #131926; --border: rgba(246,222,157,0.22); --gold: #f6de9d; --text: #f1f5f9; --muted: #94a3b8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 28px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--gold); font-weight: 900; letter-spacing: 0.14em; font-size: 16px; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px; border: 1px solid transparent; }
+    nav a:hover, nav a.active { color: var(--gold); border-color: var(--border); background: rgba(246,222,157,0.08); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 26px; margin-bottom: 20px; }
+    h1 { color: var(--gold); font-size: 24px; margin: 0 0 8px; }
+    h2 { color: #fef08a; font-size: 17px; margin: 22px 0 8px; }
+    p, li { color: #cbd5e1; font-size: 14px; }
+    ul, ol { padding-left: 20px; }
+    .meta { font-size: 12px; color: var(--muted); margin-bottom: 18px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 800; background: rgba(246,222,157,0.14); color: var(--gold); border: 1px solid var(--border); margin-bottom: 12px; }
+    .btn { display: inline-block; margin-top: 10px; padding: 10px 18px; border-radius: 999px; background: linear-gradient(120deg,#c89a3e,#f6de9d); color: #0b0d10; font-weight: 800; font-size: 13px; text-decoration: none; }
+    .lang-bar { display: flex; gap: 8px; margin-bottom: 16px; }
+    .lang-btn { cursor: pointer; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border); background: transparent; color: var(--text); font-size: 12px; font-weight: 700; }
+    .lang-btn.active { background: var(--gold); color: #0b0d10; }
+    footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 36px; }
+  </style>
+
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">✦ LIORO</a>
+      <nav>
+        <a href="privacy.html" class="">Privacidad / Privacy</a>
+        <a href="delete-account.html" class="">Eliminar Cuenta / Delete Account</a>
+        <a href="terms.html" class="active">Términos / Terms</a>
+      </nav>
+    </header>
+    <div class="lang-bar">
+      <button type="button" class="lang-btn active" data-pick="es" onclick="setLang('es')">🇪🇸 Español</button>
+      <button type="button" class="lang-btn" data-pick="en" onclick="setLang('en')">🇺🇸 English</button>
+    </div>
+    <div data-lang="es">
+<div class="card">
+  <span class="badge">TÉRMINOS Y CONDICIONES</span>
+  <h1>Términos de Servicio de Lioro</h1>
+  <p class="meta">Última actualización: 27 de noviembre de 2026 / November 27, 2026</p>
+  <h2>1. Uso de la aplicación</h2>
+  <p><strong>Lioro</strong> es una herramienta de apoyo para gestión de costos, inventario, precios y ventas para emprendedores. Los cálculos e informes son referenciales y no sustituyen asesoría contable ni tributaria profesional.</p>
+  <h2>2. Plan Gratis y Lioro PRO</h2>
+  <ul>
+    <li><strong>Plan Gratis:</strong> incluye hasta 20 productos con almacenamiento local en tu dispositivo y exportación manual.</li>
+    <li><strong>Lioro PRO (Mensual, Anual o Licencia Fundador pago único):</strong> desbloquea productos ilimitados, respaldo automático en la nube, roles de equipo, integración con sistemas externos e insignia PRO.</li>
+  </ul>
+  <h2>3. Pagos, renovaciones y cancelaciones</h2>
+  <p>Todas las suscripciones y pagos únicos dentro de Android se procesan mediante <strong>Google Play Billing</strong>. Puedes gestionar o cancelar tus suscripciones en cualquier momento desde tu cuenta de Google Play.</p>
+  <h2>4. Soporte</h2>
+  <p>Para consultas o soporte técnico escríbenos a <a href="mailto:olaqueases83@gmail.com" style="color:#f6de9d;">olaqueases83@gmail.com</a>.</p>
+</div>
+</div>
+    <div data-lang="en" style="display:none;">
+<div class="card">
+  <span class="badge">TERMS OF SERVICE</span>
+  <h1>Lioro Terms of Service</h1>
+  <p class="meta">Last updated: 27 de noviembre de 2026 / November 27, 2026</p>
+  <h2>1. Use of the App</h2>
+  <p><strong>Lioro</strong> is a business management co-pilot for pricing, inventory, recipes, and sales tracking. Calculations and reports are informational tools and do not replace professional accounting or tax advice.</p>
+  <h2>2. Free Plan & Lioro PRO</h2>
+  <ul>
+    <li><strong>Free Plan:</strong> includes up to 20 products with local on-device storage and manual backup export.</li>
+    <li><strong>Lioro PRO (Monthly, Annual, or Founder One-Time License):</strong> unlocks unlimited products, automatic cloud backup, team roles, external system sync, and the PRO badge.</li>
+  </ul>
+  <h2>3. Billing & Cancellations</h2>
+  <p>All Android purchases and subscriptions are securely processed via <strong>Google Play Billing</strong>. You may manage or cancel subscriptions anytime in your Google Play account settings.</p>
+  <h2>4. Support</h2>
+  <p>Contact support at <a href="mailto:olaqueases83@gmail.com" style="color:#f6de9d;">olaqueases83@gmail.com</a>.</p>
+</div>
+</div>
+    <footer>© 2026 Lioro · Contacto / Support: <a href="mailto:olaqueases83@gmail.com" style="color:#f6de9d;">olaqueases83@gmail.com</a></footer>
+  </div>
+  
+  <script>
+    function setLang(l) {
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.style.display = el.getAttribute('data-lang') === l ? 'block' : 'none';
+      });
+      document.querySelectorAll('.lang-btn').forEach(b => {
+        b.classList.toggle('active', b.getAttribute('data-pick') === l);
+      });
+    }
+    window.addEventListener('DOMContentLoaded', () => setLang((navigator.language || '').toLowerCase().startsWith('en') ? 'en' : 'es'));
+  </script>
+
+</body>
+</html>
